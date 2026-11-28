@@ -1,16 +1,13 @@
-## Hi there 👋
+# Arifandi Akbar
 
-<!--
-**Waguri-7/Waguri-7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Smart-contract security researcher focused on bug bounty, fork-verified PoCs, and Reactive Contracts.
 
-Here are some ideas to get you started:
+## Public work
+- Allowance Guardian: https://github.com/Waguri-7/allowance-guardian
+- ForkProof Kit: https://github.com/Waguri-7/forkproof-kit
+- DoraHacks Build: https://dorahacks.io/build/52203
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus
+- EVM smart-contract security
+- Bug bounty and audit-contest research
+- Local fork proof before reporting
