@@ -8,6 +8,10 @@ Smart-contract security researcher focused on fork-verified bug bounty work, pre
   GitHub: https://github.com/Waguri-7/allowance-guardian  
   DoraHacks: https://dorahacks.io/build/52203
 
+- **PayGuardEscrow** — Stablecoin invoice payments on QDay Aevum testnet with on-chain confirmation of payee, escrowed release, payer spending caps, and a one-time dispute brake. 14 Foundry tests pass; the full payment flow is proven on-chain.  
+  GitHub: https://github.com/Waguri-7/aevum-payguard  
+  DoraHacks: https://dorahacks.io/build/52221
+
 - **ForkProof Kit** — A small workflow kit for turning a target into a verified finding or a clean no-finding closeout: scope freeze, hypothesis ledger, fork PoC, duplicate check, and filing gate.  
   GitHub: https://github.com/Waguri-7/forkproof-kit
 
