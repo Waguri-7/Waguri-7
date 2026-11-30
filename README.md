@@ -1,4 +1,4 @@
-# Arifandi Akbar — Smart Contract Security Portfolio
+# 0xrifu — Smart Contract Security Portfolio
 
 Smart-contract security researcher focused on EVM protocol logic, fork-verified bug bounty work, invariant testing, and honest closure when a hunt does not produce a filing-grade finding.
 
