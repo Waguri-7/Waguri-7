@@ -1,6 +1,17 @@
 # Arifandi Akbar — Smart Contract Security Portfolio
 
-Smart-contract security researcher focused on fork-verified bug bounty work, pre-audit risk scans, and honest closure when a hunt does not produce a filing-grade finding.
+Smart-contract security researcher focused on EVM protocol logic, fork-verified bug bounty work, invariant testing, and honest closure when a hunt does not produce a filing-grade finding.
+
+## Current focus
+
+- EVM business-logic and authorization flaws with measurable fund impact
+- Fork PoCs that a triager can rerun without mainnet risk
+- Invariant, differential, mutation, bytecode-equivalence, and trace-replay checks
+- Pre-audit risk scans for small DeFi teams
+
+## Research outcomes
+
+Recent work includes fork-verified reports submitted to smart-contract bounty programs, supplementary evidence added during triage, and multiple hunts closed with no filing-grade finding after invariant, fuzz, fork, and source-equivalence checks. Pending findings are not described publicly until disclosure is safe.
 
 ## Selected work
 
@@ -36,11 +47,12 @@ Smart-contract security researcher focused on fork-verified bug bounty work, pre
 ## Method
 
 1. Freeze official scope, rewards, identity, and rules before testing.
-2. Map crown jewels: funds, permissions, accounting, oracles, bridges/callbacks, and upgrade paths.
-3. Write attacker hypotheses with kill criteria before running tests.
+2. Threat-model the crown jewels first: funds, permissions, accounting, oracles, bridges/callbacks, and upgrade paths.
+3. Map the surface, then write attacker hypotheses with kill criteria before running tests.
 4. Verify locally or on a fork; model output is only a hypothesis until reproduced.
-5. Check duplicates, known issues, audit history, and accepted risk.
-6. File only when impact, scope, and reproduction are clear; otherwise close the lane in a ledger.
+5. Strengthen surviving leads with invariant/fuzz checks, differential or mutation testing, bytecode/source equivalence, and historical trace replay where the target supports them.
+6. Check duplicates, known issues, audit history, and accepted risk.
+7. File only when impact, scope, prerequisites, and reproduction are clear; otherwise close the lane in a ledger.
 
 ## Services
 
@@ -55,4 +67,5 @@ Authorized targets only. No mainnet exploitation. No other users' funds or data.
 ## Contact
 
 - GitHub: https://github.com/Waguri-7
+- X: https://x.com/0xrifuu
 - Telegram: https://t.me/rifvix
